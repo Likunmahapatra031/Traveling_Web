@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>TripBoss - Your Ultimate Travel Companion | Discover Amazing Destinations</title>
+        <meta name="description" content="Plan your dream vacation with TripBoss. Discover amazing destinations, book luxurious hotels, and create unforgettable travel experiences. From Brazil to Thailand, we've got you covered.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- font awesome cdn -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <!-- fonts -->
+        <link rel = "stylesheet" href = "font/fonts.css">
+        <!-- normalize css -->
+        <link rel = "stylesheet" href = "css/normalize.css">
+        <!-- custom css -->
+        <link rel = "stylesheet" href = "css/utility.css">
+        <link rel = "stylesheet" href = "css/style.css">
+        <link rel = "stylesheet" href = "css/responsive.css">
+    </head>
+    <body>
+        <!-- Skip to main content for accessibility -->
+        <a href="#main-content" class="skip-link">Skip to main content</a>
+        
+        <!-- navbar  -->
+        <nav class = "navbar">
+            <div class = "container flex">
+                <a href = "index.html" class = "site-brand">
+                    Trip<span>Boss</span>
+                </a>
+
+                <button type = "button" id = "navbar-show-btn" class = "flex">
+                    <i class = "fas fa-bars"></i>
+                </button>
+                <div id = "navbar-collapse">
+                    <button type = "button" id = "navbar-close-btn" class = "flex">
+                        <i class = "fas fa-times"></i>
+                    </button>
+                    <ul class = "navbar-nav">
+                        <li class = "nav-item">
+                            <a href = "index.html" class = "nav-link">Home</a>
+                        </li>
+                        <li class = "nav-item">
+                            <a href = "gallery.html" class = "nav-link">Gallery</a>
+                        </li>
+                        <li class = "nav-item">
+                            <a href = "blog.html" class = "nav-link">Blog</a>
+                        </li>
+                        <li class = "nav-item">
+                            <a href = "about.html" class = "nav-link">About</a>
+                        </li>
+                        <li class = "nav-item">
+                            <a href = "contact.html" class = "nav-link">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- end of navbar  -->
+
+        <!-- header -->
+        <header class = "flex" id="main-content">
+            <div class = "container">
+                <div class = "header-title">
+                    <h1>Leave Your Footprints</h1>
+                    <p>Discover the world's most breathtaking destinations with TripBoss. From pristine beaches to historic cities, we'll help you create memories that last a lifetime. Start your journey today and explore the extraordinary.</p>
+                </div>
+                <div class = "header-form">
+                    <h2>Choose your Travel location:</h2>
+                    <form class = "flex">
+                        <input type = "text" class = "form-control" placeholder="Destination name">
+                        <input type="date" class = "form-control" placeholder="Date">
+                        <input type="number" class = "form-control" placeholder="Price ($)">
+                        <input type="submit" class = "btn" value = "Search">
+                    </form>
+                </div>
+            </div>
+        </header>
+        <!-- header -->
+
+        <!-- featured section -->
+        <section id = "featured" class = "py-4">
+            <div class = "container">
+                <div class = "title-wrap">
+                    <span class = "sm-title">know about some places before your travel</span>
+                    <h2 class = "lg-title">featured places</h2>
+                </div>
+
+                <div class = "featured-row">
+                    <div class = "featured-item my-2 shadow">
+                        <img src = "images/featured-reo-de-janeiro-brazil.jpg" alt = "Rio de Janeiro, Brazil - Christ the Redeemer and Copacabana Beach">
+                        <div class = "featured-item-content">
+                            <span>
+                                <i class = "fas fa-map-marker-alt"></i>
+                                Rio de Janeiro, Brazil
+                            </span>
+                            <div>
+                                <p class = "text">Experience the vibrant culture and stunning beaches of Rio de Janeiro. From the iconic Christ the Redeemer to the famous Copacabana Beach, this Brazilian paradise offers unforgettable adventures and breathtaking views.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class = "featured-item my-2 shadow">
+                        <img src = "images/featured-north-bondi-australia.jpg" alt = "North Bondi, Australia - Famous surf beach and coastal views">
+                        <div class = "featured-item-content">
+                            <span>
+                                <i class = "fas fa-map-marker-alt"></i>
+                                North Bondi, Australia
+                            </span>
+                            <div>
+                                <p class = "text">Discover the world-famous Bondi Beach, a surfer's paradise with golden sands and crystal-clear waters. Enjoy coastal walks, vibrant cafes, and the laid-back Australian lifestyle in this iconic beach destination.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class = "featured-item my-2 shadow">
+                        <img src = "images/featured-berlin-germany.jpg" alt = "Berlin, Germany - Historic Brandenburg Gate and modern cityscape">
+                        <div class = "featured-item-content">
+                            <span>
+                                <i class = "fas fa-map-marker-alt"></i>
+                                Berlin, Germany
+                            </span>
+                            <div>
+                                <p class = "text">Immerse yourself in the rich history and vibrant culture of Berlin. From the historic Brandenburg Gate to modern art galleries, this dynamic city offers a perfect blend of past and present.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class = "featured-item my-2 shadow">
+                        <img src = "images/featured-khwaeng-wat-arun-thailand.jpg" alt = "Wat Arun, Bangkok, Thailand - Temple of Dawn on Chao Phraya River">
+                        <div class = "featured-item-content">
+                            <span>
+                                <i class = "fas fa-map-marker-alt"></i>
+                                Wat Arun, Bangkok, Thailand
+                            </span>
+                            <div>
+                                <p class = "text">Explore the magnificent Wat Arun, the Temple of Dawn, standing majestically on the banks of the Chao Phraya River. This stunning temple complex showcases Thailand's rich cultural heritage and architectural beauty.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class = "featured-item my-2 shadow">
+                        <img src = "images/featured-rome-italy.jpg" alt = "Rome, Italy - Colosseum and ancient Roman architecture">
+                        <div class = "featured-item-content">
+                            <span>
+                                <i class = "fas fa-map-marker-alt"></i>
+                                Rome, Italy
+                            </span>
+                            <div>
+                                <p class = "text">Step back in time in the Eternal City of Rome. From the magnificent Colosseum to the Vatican's treasures, experience the grandeur of ancient Roman civilization and Renaissance art.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class = "featured-item my-2 shadow">
+                        <img src = "images/featured-fuvahmulah-maldives.jpg" alt = "Fuvahmulah, Maldives - Tropical paradise with pristine beaches">
+                        <div class = "featured-item-content">
+                            <span>
+                                <i class = "fas fa-map-marker-alt"></i>
+                                Fuvahmulah, Maldives
+                            </span>
+                            <div>
+                                <p class = "text">Escape to paradise in the Maldives, where crystal-clear turquoise waters meet pristine white sand beaches. Experience ultimate luxury in overwater bungalows and discover vibrant coral reefs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end of featured section -->
+
+        <!-- services section -->
+        <section id = "services" class = "py-4">
+            <div class = "container">
+                <div class = "title-wrap">
+                    <span class = "sm-title">know about services that we offer</span>
+                    <h2 class = "lg-title">Our services</h2>
+                </div>
+
+                <div class = "services-row">
+                    <div class = "services-item">
+                        <span class = "services-icon">
+                            <i class = "fas fa-hotel"></i>
+                        </span>
+                        <h3>Luxurious Hotels</h3>
+                        <p class = "text">Experience world-class accommodation in handpicked luxury hotels and resorts. From boutique city hotels to beachfront resorts, we ensure your comfort and satisfaction with 5-star amenities and exceptional service.</p>
+                        <a href = "#" class = "btn">Read more</a>
+                    </div>
+
+                    <div class = "services-item">
+                        <span class = "services-icon">
+                            <i class = "fas fa-map-marked-alt"></i>
+                        </span>
+                        <h3>Expert Travel Guides</h3>
+                        <p class = "text">Our certified local guides provide insider knowledge and authentic experiences. Discover hidden gems, local customs, and fascinating stories that bring each destination to life with personalized attention.</p>
+                        <a href = "#" class = "btn">Read more</a>
+                    </div>
+
+                    <div class = "services-item">
+                        <span class = "services-icon">
+                            <i class = "fas fa-money-bill"></i>
+                        </span>
+                        <h3>Best Value Packages</h3>
+                        <p class = "text">Get the most value for your money with our carefully curated travel packages. We negotiate the best rates with hotels and airlines, ensuring you get premium experiences at competitive prices with no hidden fees.</p>
+                        <a href = "#" class = "btn">Read more</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end of services section -->
+
+        <!-- testimonials section -->
+        <section id = "testimonials" class = "py-4">
+            <div class = "container">
+                <div class = "title-wrap">
+                    <span class = "sm-title">what our clients say about us</span>
+                    <h2 class = "lg-title">testimonials</h2>
+                </div>
+
+                <div class = "test-row">
+                    <div class = "test-item">
+                        <p class = "text">TripBoss made our Brazilian adventure absolutely incredible! From the moment we landed in Rio, everything was perfectly organized. Our guide knew all the best spots, and the hotel was beyond our expectations. The Christ the Redeemer tour at sunset was magical!</p>
+                        <div class = "test-item-info">
+                            <img src = "images/test-1.jpg" alt = "Kevin Wilson - Traveler to Brazil">
+                            <div>
+                                <h3>Kevin Wilson</h3>
+                                <p class = "text">Trip to Brazil</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class = "test-item">
+                        <p class = "text">Our Maldives honeymoon was pure paradise thanks to TripBoss! The overwater bungalow was stunning, and the snorkeling trips to the coral reefs were unforgettable. The staff went above and beyond to make our special trip perfect.</p>
+                        <div class = "test-item-info">
+                            <img src = "images/test-2.jpg" alt = "Ben Davis - Traveler to Maldives">
+                            <div>
+                                <h3>Ben Davis</h3>
+                                <p class = "text">Trip to Maldives</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class = "test-item">
+                        <p class = "text">Thailand was amazing! TripBoss arranged the perfect mix of cultural experiences and relaxation. The temple tours in Bangkok were fascinating, and our guide shared so much local knowledge. The beach resort in Phuket was the perfect ending to our adventure.</p>
+                        <div class = "test-item-info">
+                            <img src = "images/test-3.jpg" alt = "Jaura Jones - Traveler to Thailand">
+                            <div>
+                                <h3>Jaura Jones</h3>
+                                <p class = "text">Trip to Thailand</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end of testimonials section -->
+
+        <!-- video section -->
+        <section id = "video">
+            <div class = "video-wrapper flex">
+                <video loop muted playsinline preload="metadata">
+                    <source src = "videos/video-section.mp4" type = "video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <button type = "button" id = "play-btn" aria-label="Play video">
+                    <i class = "fas fa-play"></i>
+                </button>
+                <div class="video-overlay">
+                    <h3>Experience the World</h3>
+                    <p>Watch our travel video to see the amazing destinations we offer</p>
+                </div>
+            </div>
+        </section>
+        <!-- end of video section -->
+
+        <!-- footer -->
+        <footer class = "py-4">
+            <div class = "container footer-row">
+                <div class = "footer-item">
+                    <a href = "index.html" class = "site-brand">
+                        Trip<span>Boss</span>
+                    </a>
+                    <p class = "text">Your trusted partner in creating unforgettable travel experiences. With over 15 years of expertise, we specialize in crafting personalized journeys to the world's most amazing destinations. Let us turn your travel dreams into reality.</p>
+                </div>
+
+                <div class = "footer-item">
+                    <h2>Follow us on: </h2>
+                    <ul class = "social-links">
+                        <li>
+                            <a href = "https://facebook.com/tripboss" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
+                                <i class = "fab fa-facebook-f"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href = "https://instagram.com/tripboss" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+                                <i class = "fab fa-instagram"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href = "https://twitter.com/tripboss" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Twitter">
+                                <i class = "fab fa-twitter"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href = "https://pinterest.com/tripboss" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Pinterest">
+                                <i class = "fab fa-pinterest"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href = "https://youtube.com/tripboss" target="_blank" rel="noopener noreferrer" aria-label="Follow us on YouTube">
+                                <i class = "fab fa-youtube"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class = "footer-item">
+                    <h2>Popular Places:</h2>
+                    <ul>
+                        <li><a href = "gallery.html#thailand">Thailand</a></li>
+                        <li><a href = "gallery.html#australia">Australia</a></li>
+                        <li><a href = "gallery.html#maldives">Maldives</a></li>
+                        <li><a href = "gallery.html#italy">Italy</a></li>
+                        <li><a href = "gallery.html#brazil">Brazil</a></li>
+                    </ul>
+                </div>
+
+                <div class = "subscribe-form footer-item">
+                    <h2>Subscribe for Newsletter!</h2>
+                    <form class = "flex">
+                        <input type = "email" placeholder="Enter Email" class = "form-control">
+                        <input type = "submit" class = "btn" value = "Subscribe">
+                    </form>
+                </div>
+            </div>
+        </footer>
+        <!-- end of footer -->
+
+        <!-- js -->
+    </body>
+</html>
